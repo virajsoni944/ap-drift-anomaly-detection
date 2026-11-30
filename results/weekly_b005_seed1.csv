@@ -1,0 +1,1153 @@
+week,n,pos,flagged,tp,model
+2023-09-25,91,0,1,0,Rules
+2023-10-02,20135,104,103,6,Rules
+2023-10-09,21254,120,110,13,Rules
+2023-10-16,19959,121,103,5,Rules
+2023-10-23,26775,139,137,23,Rules
+2023-10-30,17613,119,93,6,Rules
+2023-11-06,13098,75,70,2,Rules
+2023-11-13,28013,119,143,9,Rules
+2023-11-20,26309,93,133,13,Rules
+2023-11-27,17644,113,94,4,Rules
+2023-12-04,17790,104,93,3,Rules
+2023-12-11,21047,123,109,6,Rules
+2023-12-18,31686,139,161,10,Rules
+2023-12-25,11782,61,61,2,Rules
+2024-01-01,12369,74,66,1,Rules
+2024-01-08,19432,93,100,6,Rules
+2024-01-15,19878,90,103,5,Rules
+2024-01-22,29315,135,151,18,Rules
+2024-01-29,19187,100,99,6,Rules
+2024-02-05,21976,109,114,6,Rules
+2024-02-12,23777,140,124,6,Rules
+2024-02-19,28706,116,148,10,Rules
+2024-02-26,20137,109,104,9,Rules
+2024-03-04,19955,106,103,8,Rules
+2024-03-11,18009,96,93,6,Rules
+2024-03-18,32210,151,164,21,Rules
+2024-03-25,12712,142,65,7,Rules
+2024-04-01,20234,116,105,3,Rules
+2024-04-08,19154,141,98,14,Rules
+2024-04-15,22623,181,116,12,Rules
+2024-04-22,30000,225,154,23,Rules
+2024-04-29,17769,195,92,9,Rules
+2024-05-06,17962,200,94,17,Rules
+2024-05-13,18390,204,96,14,Rules
+2024-05-20,28292,241,147,23,Rules
+2024-05-27,20083,175,105,19,Rules
+2024-06-03,22091,218,115,7,Rules
+2024-06-10,22312,266,116,21,Rules
+2024-06-17,30251,276,154,32,Rules
+2024-06-24,1207,33,10,2,Rules
+2024-07-01,32118,311,164,27,Rules
+2024-07-08,21661,206,112,16,Rules
+2024-07-15,17975,209,93,13,Rules
+2024-07-22,31120,282,159,29,Rules
+2024-07-29,19052,238,98,15,Rules
+2024-08-05,19984,223,104,14,Rules
+2024-08-12,25108,230,128,25,Rules
+2024-08-19,34882,302,178,31,Rules
+2024-08-26,15786,203,82,6,Rules
+2024-09-02,17876,185,94,16,Rules
+2024-09-09,18411,210,95,11,Rules
+2024-09-16,24415,237,126,14,Rules
+2024-09-23,26510,229,136,24,Rules
+2024-09-30,20232,210,104,10,Rules
+2024-10-07,24441,227,126,24,Rules
+2024-10-14,16824,152,87,6,Rules
+2024-10-21,29233,273,149,23,Rules
+2024-10-28,16160,207,84,9,Rules
+2024-11-04,19003,180,99,15,Rules
+2024-11-11,18062,173,95,15,Rules
+2024-11-18,36101,298,183,34,Rules
+2024-11-25,10186,118,53,8,Rules
+2024-12-02,23743,241,122,16,Rules
+2024-12-09,22817,248,119,16,Rules
+2024-12-16,36278,334,187,22,Rules
+2024-12-23,10704,211,58,11,Rules
+2024-12-30,11556,205,60,15,Rules
+2025-01-06,22049,179,113,36,Rules
+2025-01-13,24794,202,127,29,Rules
+2025-01-20,32015,193,164,73,Rules
+2025-01-27,20629,209,107,28,Rules
+2025-02-03,25354,213,129,19,Rules
+2025-02-10,21980,213,113,19,Rules
+2025-02-17,34853,249,178,23,Rules
+2025-02-24,17752,201,92,22,Rules
+2025-03-03,22090,199,113,9,Rules
+2025-03-10,16779,156,87,14,Rules
+2025-03-17,22564,186,116,9,Rules
+2025-03-24,30524,251,155,17,Rules
+2025-03-31,18869,184,97,14,Rules
+2025-04-07,23256,191,119,16,Rules
+2025-04-14,18610,217,96,11,Rules
+2025-04-21,28303,224,146,31,Rules
+2025-04-28,20068,145,104,13,Rules
+2025-05-05,20116,176,104,23,Rules
+2025-05-12,23810,187,124,33,Rules
+2025-05-19,32830,309,168,66,Rules
+2025-05-26,14142,106,73,9,Rules
+2025-06-02,19511,191,100,19,Rules
+2025-06-09,23595,166,121,13,Rules
+2025-06-16,14246,166,75,16,Rules
+2025-06-23,13978,146,74,32,Rules
+2025-06-30,24590,184,127,13,Rules
+2025-07-07,22298,171,114,16,Rules
+2025-07-14,21733,182,112,16,Rules
+2025-07-21,29908,206,152,45,Rules
+2025-07-28,18960,188,98,12,Rules
+2025-08-04,22952,206,118,23,Rules
+2025-08-11,25524,234,130,15,Rules
+2025-08-18,30097,234,154,41,Rules
+2025-08-25,14204,170,73,29,Rules
+2025-09-01,22476,222,116,15,Rules
+2025-09-08,17082,181,88,9,Rules
+2025-09-15,15549,182,82,18,Rules
+2025-09-22,24828,275,128,27,Rules
+2025-09-29,18037,156,94,11,Rules
+2025-10-06,23525,194,119,22,Rules
+2025-10-13,28268,177,146,19,Rules
+2025-10-20,27841,174,142,12,Rules
+2025-10-27,15015,131,78,14,Rules
+2025-11-03,27017,216,139,18,Rules
+2025-11-10,19284,122,100,10,Rules
+2025-11-17,30084,231,153,34,Rules
+2025-11-24,8719,68,46,2,Rules
+2025-12-01,21903,126,111,18,Rules
+2025-12-08,22604,122,118,15,Rules
+2025-12-15,22365,127,115,14,Rules
+2025-12-22,24177,147,124,17,Rules
+2025-12-29,16265,105,86,13,Rules
+2026-01-05,26875,128,136,9,Rules
+2026-01-12,19701,122,102,15,Rules
+2026-01-19,32495,136,166,26,Rules
+2026-01-26,12555,92,67,13,Rules
+2026-02-02,24203,123,123,9,Rules
+2026-02-09,22781,126,117,21,Rules
+2026-02-16,30822,149,158,20,Rules
+2026-02-23,18485,92,95,10,Rules
+2026-03-02,21879,98,112,18,Rules
+2026-03-09,18818,105,97,12,Rules
+2026-03-16,22323,114,115,15,Rules
+2026-03-23,28241,132,145,21,Rules
+2026-03-30,19671,99,102,11,Rules
+2026-04-06,21642,90,111,12,Rules
+2026-04-13,28404,134,146,22,Rules
+2026-04-20,27935,128,142,17,Rules
+2026-04-27,18364,92,95,12,Rules
+2026-05-04,20816,121,108,15,Rules
+2026-05-11,21045,105,108,16,Rules
+2026-05-18,35009,161,179,27,Rules
+2026-05-25,17632,98,92,11,Rules
+2026-06-01,21383,91,110,9,Rules
+2026-06-08,20778,125,107,7,Rules
+2026-06-15,21950,132,112,15,Rules
+2026-06-22,14585,117,76,16,Rules
+2023-09-25,91,0,1,0,Isolation Forest (static)
+2023-10-02,20135,104,103,4,Isolation Forest (static)
+2023-10-09,21254,120,110,8,Isolation Forest (static)
+2023-10-16,19959,121,103,3,Isolation Forest (static)
+2023-10-23,26775,139,137,7,Isolation Forest (static)
+2023-10-30,17613,119,93,4,Isolation Forest (static)
+2023-11-06,13098,75,70,2,Isolation Forest (static)
+2023-11-13,28013,119,143,8,Isolation Forest (static)
+2023-11-20,26309,93,133,8,Isolation Forest (static)
+2023-11-27,17644,113,94,2,Isolation Forest (static)
+2023-12-04,17790,104,93,2,Isolation Forest (static)
+2023-12-11,21047,123,109,4,Isolation Forest (static)
+2023-12-18,31686,139,161,3,Isolation Forest (static)
+2023-12-25,11782,61,61,1,Isolation Forest (static)
+2024-01-01,12369,74,66,1,Isolation Forest (static)
+2024-01-08,19432,93,100,2,Isolation Forest (static)
+2024-01-15,19878,90,103,4,Isolation Forest (static)
+2024-01-22,29315,135,151,7,Isolation Forest (static)
+2024-01-29,19187,100,99,1,Isolation Forest (static)
+2024-02-05,21976,109,114,5,Isolation Forest (static)
+2024-02-12,23777,140,124,3,Isolation Forest (static)
+2024-02-19,28706,116,148,1,Isolation Forest (static)
+2024-02-26,20137,109,104,3,Isolation Forest (static)
+2024-03-04,19955,106,103,1,Isolation Forest (static)
+2024-03-11,18009,96,93,5,Isolation Forest (static)
+2024-03-18,32210,151,164,7,Isolation Forest (static)
+2024-03-25,12712,142,65,5,Isolation Forest (static)
+2024-04-01,20234,116,105,3,Isolation Forest (static)
+2024-04-08,19154,141,98,4,Isolation Forest (static)
+2024-04-15,22623,181,116,6,Isolation Forest (static)
+2024-04-22,30000,225,154,4,Isolation Forest (static)
+2024-04-29,17769,195,92,5,Isolation Forest (static)
+2024-05-06,17962,200,94,1,Isolation Forest (static)
+2024-05-13,18390,204,96,7,Isolation Forest (static)
+2024-05-20,28292,241,147,5,Isolation Forest (static)
+2024-05-27,20083,175,105,6,Isolation Forest (static)
+2024-06-03,22091,218,115,6,Isolation Forest (static)
+2024-06-10,22312,266,116,10,Isolation Forest (static)
+2024-06-17,30251,276,154,18,Isolation Forest (static)
+2024-06-24,1207,33,10,3,Isolation Forest (static)
+2024-07-01,32118,311,164,7,Isolation Forest (static)
+2024-07-08,21661,206,112,7,Isolation Forest (static)
+2024-07-15,17975,209,93,3,Isolation Forest (static)
+2024-07-22,31120,282,159,5,Isolation Forest (static)
+2024-07-29,19052,238,98,8,Isolation Forest (static)
+2024-08-05,19984,223,104,4,Isolation Forest (static)
+2024-08-12,25108,230,128,7,Isolation Forest (static)
+2024-08-19,34882,302,178,11,Isolation Forest (static)
+2024-08-26,15786,203,82,2,Isolation Forest (static)
+2024-09-02,17876,185,94,6,Isolation Forest (static)
+2024-09-09,18411,210,95,2,Isolation Forest (static)
+2024-09-16,24415,237,126,6,Isolation Forest (static)
+2024-09-23,26510,229,136,11,Isolation Forest (static)
+2024-09-30,20232,210,104,6,Isolation Forest (static)
+2024-10-07,24441,227,126,14,Isolation Forest (static)
+2024-10-14,16824,152,87,5,Isolation Forest (static)
+2024-10-21,29233,273,149,10,Isolation Forest (static)
+2024-10-28,16160,207,84,7,Isolation Forest (static)
+2024-11-04,19003,180,99,5,Isolation Forest (static)
+2024-11-11,18062,173,95,6,Isolation Forest (static)
+2024-11-18,36101,298,183,12,Isolation Forest (static)
+2024-11-25,10186,118,53,3,Isolation Forest (static)
+2024-12-02,23743,241,122,4,Isolation Forest (static)
+2024-12-09,22817,248,119,6,Isolation Forest (static)
+2024-12-16,36278,334,187,13,Isolation Forest (static)
+2024-12-23,10704,211,58,4,Isolation Forest (static)
+2024-12-30,11556,205,60,9,Isolation Forest (static)
+2025-01-06,22049,179,113,11,Isolation Forest (static)
+2025-01-13,24794,202,127,17,Isolation Forest (static)
+2025-01-20,32015,193,164,31,Isolation Forest (static)
+2025-01-27,20629,209,107,18,Isolation Forest (static)
+2025-02-03,25354,213,129,32,Isolation Forest (static)
+2025-02-10,21980,213,113,20,Isolation Forest (static)
+2025-02-17,34853,249,178,20,Isolation Forest (static)
+2025-02-24,17752,201,92,3,Isolation Forest (static)
+2025-03-03,22090,199,113,3,Isolation Forest (static)
+2025-03-10,16779,156,87,5,Isolation Forest (static)
+2025-03-17,22564,186,116,9,Isolation Forest (static)
+2025-03-24,30524,251,155,7,Isolation Forest (static)
+2025-03-31,18869,184,97,8,Isolation Forest (static)
+2025-04-07,23256,191,119,10,Isolation Forest (static)
+2025-04-14,18610,217,96,14,Isolation Forest (static)
+2025-04-21,28303,224,146,9,Isolation Forest (static)
+2025-04-28,20068,145,104,4,Isolation Forest (static)
+2025-05-05,20116,176,104,3,Isolation Forest (static)
+2025-05-12,23810,187,124,18,Isolation Forest (static)
+2025-05-19,32830,309,168,36,Isolation Forest (static)
+2025-05-26,14142,106,73,1,Isolation Forest (static)
+2025-06-02,19511,191,100,9,Isolation Forest (static)
+2025-06-09,23595,166,121,11,Isolation Forest (static)
+2025-06-16,14246,166,75,5,Isolation Forest (static)
+2025-06-23,13978,146,74,3,Isolation Forest (static)
+2025-06-30,24590,184,127,7,Isolation Forest (static)
+2025-07-07,22298,171,114,4,Isolation Forest (static)
+2025-07-14,21733,182,112,6,Isolation Forest (static)
+2025-07-21,29908,206,152,15,Isolation Forest (static)
+2025-07-28,18960,188,98,4,Isolation Forest (static)
+2025-08-04,22952,206,118,5,Isolation Forest (static)
+2025-08-11,25524,234,130,13,Isolation Forest (static)
+2025-08-18,30097,234,154,15,Isolation Forest (static)
+2025-08-25,14204,170,73,5,Isolation Forest (static)
+2025-09-01,22476,222,116,9,Isolation Forest (static)
+2025-09-08,17082,181,88,5,Isolation Forest (static)
+2025-09-15,15549,182,82,1,Isolation Forest (static)
+2025-09-22,24828,275,128,4,Isolation Forest (static)
+2025-09-29,18037,156,94,8,Isolation Forest (static)
+2025-10-06,23525,194,119,6,Isolation Forest (static)
+2025-10-13,28268,177,146,15,Isolation Forest (static)
+2025-10-20,27841,174,142,16,Isolation Forest (static)
+2025-10-27,15015,131,78,11,Isolation Forest (static)
+2025-11-03,27017,216,139,8,Isolation Forest (static)
+2025-11-10,19284,122,100,7,Isolation Forest (static)
+2025-11-17,30084,231,153,11,Isolation Forest (static)
+2025-11-24,8719,68,46,5,Isolation Forest (static)
+2025-12-01,21903,126,111,3,Isolation Forest (static)
+2025-12-08,22604,122,118,12,Isolation Forest (static)
+2025-12-15,22365,127,115,6,Isolation Forest (static)
+2025-12-22,24177,147,124,18,Isolation Forest (static)
+2025-12-29,16265,105,86,10,Isolation Forest (static)
+2026-01-05,26875,128,136,12,Isolation Forest (static)
+2026-01-12,19701,122,102,3,Isolation Forest (static)
+2026-01-19,32495,136,166,32,Isolation Forest (static)
+2026-01-26,12555,92,67,8,Isolation Forest (static)
+2026-02-02,24203,123,123,6,Isolation Forest (static)
+2026-02-09,22781,126,117,18,Isolation Forest (static)
+2026-02-16,30822,149,158,21,Isolation Forest (static)
+2026-02-23,18485,92,95,4,Isolation Forest (static)
+2026-03-02,21879,98,112,10,Isolation Forest (static)
+2026-03-09,18818,105,97,5,Isolation Forest (static)
+2026-03-16,22323,114,115,14,Isolation Forest (static)
+2026-03-23,28241,132,145,16,Isolation Forest (static)
+2026-03-30,19671,99,102,7,Isolation Forest (static)
+2026-04-06,21642,90,111,5,Isolation Forest (static)
+2026-04-13,28404,134,146,17,Isolation Forest (static)
+2026-04-20,27935,128,142,16,Isolation Forest (static)
+2026-04-27,18364,92,95,5,Isolation Forest (static)
+2026-05-04,20816,121,108,7,Isolation Forest (static)
+2026-05-11,21045,105,108,6,Isolation Forest (static)
+2026-05-18,35009,161,179,17,Isolation Forest (static)
+2026-05-25,17632,98,92,6,Isolation Forest (static)
+2026-06-01,21383,91,110,3,Isolation Forest (static)
+2026-06-08,20778,125,107,6,Isolation Forest (static)
+2026-06-15,21950,132,112,14,Isolation Forest (static)
+2026-06-22,14585,117,76,27,Isolation Forest (static)
+2023-09-25,91,0,1,0,Logistic regression (static)
+2023-10-02,20135,104,103,17,Logistic regression (static)
+2023-10-09,21254,120,110,12,Logistic regression (static)
+2023-10-16,19959,121,103,9,Logistic regression (static)
+2023-10-23,26775,139,137,26,Logistic regression (static)
+2023-10-30,17613,119,93,13,Logistic regression (static)
+2023-11-06,13098,75,70,7,Logistic regression (static)
+2023-11-13,28013,119,143,8,Logistic regression (static)
+2023-11-20,26309,93,133,9,Logistic regression (static)
+2023-11-27,17644,113,94,12,Logistic regression (static)
+2023-12-04,17790,104,93,7,Logistic regression (static)
+2023-12-11,21047,123,109,11,Logistic regression (static)
+2023-12-18,31686,139,161,5,Logistic regression (static)
+2023-12-25,11782,61,61,4,Logistic regression (static)
+2024-01-01,12369,74,66,5,Logistic regression (static)
+2024-01-08,19432,93,100,9,Logistic regression (static)
+2024-01-15,19878,90,103,7,Logistic regression (static)
+2024-01-22,29315,135,151,34,Logistic regression (static)
+2024-01-29,19187,100,99,9,Logistic regression (static)
+2024-02-05,21976,109,114,13,Logistic regression (static)
+2024-02-12,23777,140,124,14,Logistic regression (static)
+2024-02-19,28706,116,148,13,Logistic regression (static)
+2024-02-26,20137,109,104,4,Logistic regression (static)
+2024-03-04,19955,106,103,9,Logistic regression (static)
+2024-03-11,18009,96,93,8,Logistic regression (static)
+2024-03-18,32210,151,164,21,Logistic regression (static)
+2024-03-25,12712,142,65,10,Logistic regression (static)
+2024-04-01,20234,116,105,10,Logistic regression (static)
+2024-04-08,19154,141,98,17,Logistic regression (static)
+2024-04-15,22623,181,116,11,Logistic regression (static)
+2024-04-22,30000,225,154,34,Logistic regression (static)
+2024-04-29,17769,195,92,18,Logistic regression (static)
+2024-05-06,17962,200,94,17,Logistic regression (static)
+2024-05-13,18390,204,96,15,Logistic regression (static)
+2024-05-20,28292,241,147,23,Logistic regression (static)
+2024-05-27,20083,175,105,13,Logistic regression (static)
+2024-06-03,22091,218,115,14,Logistic regression (static)
+2024-06-10,22312,266,116,14,Logistic regression (static)
+2024-06-17,30251,276,154,45,Logistic regression (static)
+2024-06-24,1207,33,10,6,Logistic regression (static)
+2024-07-01,32118,311,164,21,Logistic regression (static)
+2024-07-08,21661,206,112,20,Logistic regression (static)
+2024-07-15,17975,209,93,22,Logistic regression (static)
+2024-07-22,31120,282,159,32,Logistic regression (static)
+2024-07-29,19052,238,98,26,Logistic regression (static)
+2024-08-05,19984,223,104,12,Logistic regression (static)
+2024-08-12,25108,230,128,23,Logistic regression (static)
+2024-08-19,34882,302,178,33,Logistic regression (static)
+2024-08-26,15786,203,82,12,Logistic regression (static)
+2024-09-02,17876,185,94,11,Logistic regression (static)
+2024-09-09,18411,210,95,20,Logistic regression (static)
+2024-09-16,24415,237,126,20,Logistic regression (static)
+2024-09-23,26510,229,136,29,Logistic regression (static)
+2024-09-30,20232,210,104,11,Logistic regression (static)
+2024-10-07,24441,227,126,25,Logistic regression (static)
+2024-10-14,16824,152,87,13,Logistic regression (static)
+2024-10-21,29233,273,149,19,Logistic regression (static)
+2024-10-28,16160,207,84,17,Logistic regression (static)
+2024-11-04,19003,180,99,13,Logistic regression (static)
+2024-11-11,18062,173,95,14,Logistic regression (static)
+2024-11-18,36101,298,183,33,Logistic regression (static)
+2024-11-25,10186,118,53,13,Logistic regression (static)
+2024-12-02,23743,241,122,19,Logistic regression (static)
+2024-12-09,22817,248,119,13,Logistic regression (static)
+2024-12-16,36278,334,187,27,Logistic regression (static)
+2024-12-23,10704,211,58,21,Logistic regression (static)
+2024-12-30,11556,205,60,4,Logistic regression (static)
+2025-01-06,22049,179,113,60,Logistic regression (static)
+2025-01-13,24794,202,127,70,Logistic regression (static)
+2025-01-20,32015,193,164,61,Logistic regression (static)
+2025-01-27,20629,209,107,74,Logistic regression (static)
+2025-02-03,25354,213,129,59,Logistic regression (static)
+2025-02-10,21980,213,113,81,Logistic regression (static)
+2025-02-17,34853,249,178,58,Logistic regression (static)
+2025-02-24,17752,201,92,28,Logistic regression (static)
+2025-03-03,22090,199,113,36,Logistic regression (static)
+2025-03-10,16779,156,87,48,Logistic regression (static)
+2025-03-17,22564,186,116,62,Logistic regression (static)
+2025-03-24,30524,251,155,53,Logistic regression (static)
+2025-03-31,18869,184,97,19,Logistic regression (static)
+2025-04-07,23256,191,119,59,Logistic regression (static)
+2025-04-14,18610,217,96,59,Logistic regression (static)
+2025-04-21,28303,224,146,41,Logistic regression (static)
+2025-04-28,20068,145,104,32,Logistic regression (static)
+2025-05-05,20116,176,104,39,Logistic regression (static)
+2025-05-12,23810,187,124,63,Logistic regression (static)
+2025-05-19,32830,309,168,77,Logistic regression (static)
+2025-05-26,14142,106,73,21,Logistic regression (static)
+2025-06-02,19511,191,100,34,Logistic regression (static)
+2025-06-09,23595,166,121,43,Logistic regression (static)
+2025-06-16,14246,166,75,29,Logistic regression (static)
+2025-06-23,13978,146,74,16,Logistic regression (static)
+2025-06-30,24590,184,127,40,Logistic regression (static)
+2025-07-07,22298,171,114,60,Logistic regression (static)
+2025-07-14,21733,182,112,62,Logistic regression (static)
+2025-07-21,29908,206,152,44,Logistic regression (static)
+2025-07-28,18960,188,98,58,Logistic regression (static)
+2025-08-04,22952,206,118,37,Logistic regression (static)
+2025-08-11,25524,234,130,73,Logistic regression (static)
+2025-08-18,30097,234,154,60,Logistic regression (static)
+2025-08-25,14204,170,73,25,Logistic regression (static)
+2025-09-01,22476,222,116,48,Logistic regression (static)
+2025-09-08,17082,181,88,28,Logistic regression (static)
+2025-09-15,15549,182,82,33,Logistic regression (static)
+2025-09-22,24828,275,128,40,Logistic regression (static)
+2025-09-29,18037,156,94,20,Logistic regression (static)
+2025-10-06,23525,194,119,68,Logistic regression (static)
+2025-10-13,28268,177,146,59,Logistic regression (static)
+2025-10-20,27841,174,142,39,Logistic regression (static)
+2025-10-27,15015,131,78,31,Logistic regression (static)
+2025-11-03,27017,216,139,51,Logistic regression (static)
+2025-11-10,19284,122,100,20,Logistic regression (static)
+2025-11-17,30084,231,153,29,Logistic regression (static)
+2025-11-24,8719,68,46,3,Logistic regression (static)
+2025-12-01,21903,126,111,6,Logistic regression (static)
+2025-12-08,22604,122,118,6,Logistic regression (static)
+2025-12-15,22365,127,115,16,Logistic regression (static)
+2025-12-22,24177,147,124,6,Logistic regression (static)
+2025-12-29,16265,105,86,3,Logistic regression (static)
+2026-01-05,26875,128,136,5,Logistic regression (static)
+2026-01-12,19701,122,102,3,Logistic regression (static)
+2026-01-19,32495,136,166,6,Logistic regression (static)
+2026-01-26,12555,92,67,5,Logistic regression (static)
+2026-02-02,24203,123,123,0,Logistic regression (static)
+2026-02-09,22781,126,117,1,Logistic regression (static)
+2026-02-16,30822,149,158,7,Logistic regression (static)
+2026-02-23,18485,92,95,3,Logistic regression (static)
+2026-03-02,21879,98,112,2,Logistic regression (static)
+2026-03-09,18818,105,97,4,Logistic regression (static)
+2026-03-16,22323,114,115,2,Logistic regression (static)
+2026-03-23,28241,132,145,3,Logistic regression (static)
+2026-03-30,19671,99,102,3,Logistic regression (static)
+2026-04-06,21642,90,111,1,Logistic regression (static)
+2026-04-13,28404,134,146,6,Logistic regression (static)
+2026-04-20,27935,128,142,5,Logistic regression (static)
+2026-04-27,18364,92,95,2,Logistic regression (static)
+2026-05-04,20816,121,108,1,Logistic regression (static)
+2026-05-11,21045,105,108,2,Logistic regression (static)
+2026-05-18,35009,161,179,4,Logistic regression (static)
+2026-05-25,17632,98,92,6,Logistic regression (static)
+2026-06-01,21383,91,110,3,Logistic regression (static)
+2026-06-08,20778,125,107,2,Logistic regression (static)
+2026-06-15,21950,132,112,5,Logistic regression (static)
+2026-06-22,14585,117,76,14,Logistic regression (static)
+2023-09-25,91,0,1,0,Logistic regression (monthly retrain)
+2023-10-02,20135,104,103,17,Logistic regression (monthly retrain)
+2023-10-09,21254,120,110,12,Logistic regression (monthly retrain)
+2023-10-16,19959,121,103,9,Logistic regression (monthly retrain)
+2023-10-23,26775,139,137,26,Logistic regression (monthly retrain)
+2023-10-30,17613,119,93,14,Logistic regression (monthly retrain)
+2023-11-06,13098,75,70,7,Logistic regression (monthly retrain)
+2023-11-13,28013,119,143,9,Logistic regression (monthly retrain)
+2023-11-20,26309,93,133,14,Logistic regression (monthly retrain)
+2023-11-27,17644,113,94,13,Logistic regression (monthly retrain)
+2023-12-04,17790,104,93,6,Logistic regression (monthly retrain)
+2023-12-11,21047,123,109,10,Logistic regression (monthly retrain)
+2023-12-18,31686,139,161,7,Logistic regression (monthly retrain)
+2023-12-25,11782,61,61,4,Logistic regression (monthly retrain)
+2024-01-01,12369,74,66,6,Logistic regression (monthly retrain)
+2024-01-08,19432,93,100,9,Logistic regression (monthly retrain)
+2024-01-15,19878,90,103,9,Logistic regression (monthly retrain)
+2024-01-22,29315,135,151,44,Logistic regression (monthly retrain)
+2024-01-29,19187,100,99,12,Logistic regression (monthly retrain)
+2024-02-05,21976,109,114,15,Logistic regression (monthly retrain)
+2024-02-12,23777,140,124,23,Logistic regression (monthly retrain)
+2024-02-19,28706,116,148,27,Logistic regression (monthly retrain)
+2024-02-26,20137,109,104,10,Logistic regression (monthly retrain)
+2024-03-04,19955,106,103,16,Logistic regression (monthly retrain)
+2024-03-11,18009,96,93,11,Logistic regression (monthly retrain)
+2024-03-18,32210,151,164,39,Logistic regression (monthly retrain)
+2024-03-25,12712,142,65,11,Logistic regression (monthly retrain)
+2024-04-01,20234,116,105,18,Logistic regression (monthly retrain)
+2024-04-08,19154,141,98,26,Logistic regression (monthly retrain)
+2024-04-15,22623,181,116,18,Logistic regression (monthly retrain)
+2024-04-22,30000,225,154,68,Logistic regression (monthly retrain)
+2024-04-29,17769,195,92,28,Logistic regression (monthly retrain)
+2024-05-06,17962,200,94,25,Logistic regression (monthly retrain)
+2024-05-13,18390,204,96,23,Logistic regression (monthly retrain)
+2024-05-20,28292,241,147,60,Logistic regression (monthly retrain)
+2024-05-27,20083,175,105,22,Logistic regression (monthly retrain)
+2024-06-03,22091,218,115,25,Logistic regression (monthly retrain)
+2024-06-10,22312,266,116,26,Logistic regression (monthly retrain)
+2024-06-17,30251,276,154,74,Logistic regression (monthly retrain)
+2024-06-24,1207,33,10,7,Logistic regression (monthly retrain)
+2024-07-01,32118,311,164,36,Logistic regression (monthly retrain)
+2024-07-08,21661,206,112,28,Logistic regression (monthly retrain)
+2024-07-15,17975,209,93,33,Logistic regression (monthly retrain)
+2024-07-22,31120,282,159,63,Logistic regression (monthly retrain)
+2024-07-29,19052,238,98,34,Logistic regression (monthly retrain)
+2024-08-05,19984,223,104,23,Logistic regression (monthly retrain)
+2024-08-12,25108,230,128,28,Logistic regression (monthly retrain)
+2024-08-19,34882,302,178,69,Logistic regression (monthly retrain)
+2024-08-26,15786,203,82,19,Logistic regression (monthly retrain)
+2024-09-02,17876,185,94,26,Logistic regression (monthly retrain)
+2024-09-09,18411,210,95,24,Logistic regression (monthly retrain)
+2024-09-16,24415,237,126,35,Logistic regression (monthly retrain)
+2024-09-23,26510,229,136,55,Logistic regression (monthly retrain)
+2024-09-30,20232,210,104,30,Logistic regression (monthly retrain)
+2024-10-07,24441,227,126,27,Logistic regression (monthly retrain)
+2024-10-14,16824,152,87,17,Logistic regression (monthly retrain)
+2024-10-21,29233,273,149,55,Logistic regression (monthly retrain)
+2024-10-28,16160,207,84,27,Logistic regression (monthly retrain)
+2024-11-04,19003,180,99,23,Logistic regression (monthly retrain)
+2024-11-11,18062,173,95,20,Logistic regression (monthly retrain)
+2024-11-18,36101,298,183,65,Logistic regression (monthly retrain)
+2024-11-25,10186,118,53,13,Logistic regression (monthly retrain)
+2024-12-02,23743,241,122,29,Logistic regression (monthly retrain)
+2024-12-09,22817,248,119,26,Logistic regression (monthly retrain)
+2024-12-16,36278,334,187,32,Logistic regression (monthly retrain)
+2024-12-23,10704,211,58,25,Logistic regression (monthly retrain)
+2024-12-30,11556,205,60,7,Logistic regression (monthly retrain)
+2025-01-06,22049,179,113,59,Logistic regression (monthly retrain)
+2025-01-13,24794,202,127,72,Logistic regression (monthly retrain)
+2025-01-20,32015,193,164,66,Logistic regression (monthly retrain)
+2025-01-27,20629,209,107,76,Logistic regression (monthly retrain)
+2025-02-03,25354,213,129,65,Logistic regression (monthly retrain)
+2025-02-10,21980,213,113,83,Logistic regression (monthly retrain)
+2025-02-17,34853,249,178,72,Logistic regression (monthly retrain)
+2025-02-24,17752,201,92,33,Logistic regression (monthly retrain)
+2025-03-03,22090,199,113,46,Logistic regression (monthly retrain)
+2025-03-10,16779,156,87,53,Logistic regression (monthly retrain)
+2025-03-17,22564,186,116,72,Logistic regression (monthly retrain)
+2025-03-24,30524,251,155,79,Logistic regression (monthly retrain)
+2025-03-31,18869,184,97,36,Logistic regression (monthly retrain)
+2025-04-07,23256,191,119,72,Logistic regression (monthly retrain)
+2025-04-14,18610,217,96,68,Logistic regression (monthly retrain)
+2025-04-21,28303,224,146,81,Logistic regression (monthly retrain)
+2025-04-28,20068,145,104,55,Logistic regression (monthly retrain)
+2025-05-05,20116,176,104,55,Logistic regression (monthly retrain)
+2025-05-12,23810,187,124,84,Logistic regression (monthly retrain)
+2025-05-19,32830,309,168,115,Logistic regression (monthly retrain)
+2025-05-26,14142,106,73,29,Logistic regression (monthly retrain)
+2025-06-02,19511,191,100,53,Logistic regression (monthly retrain)
+2025-06-09,23595,166,121,62,Logistic regression (monthly retrain)
+2025-06-16,14246,166,75,49,Logistic regression (monthly retrain)
+2025-06-23,13978,146,74,51,Logistic regression (monthly retrain)
+2025-06-30,24590,184,127,70,Logistic regression (monthly retrain)
+2025-07-07,22298,171,114,69,Logistic regression (monthly retrain)
+2025-07-14,21733,182,112,77,Logistic regression (monthly retrain)
+2025-07-21,29908,206,152,96,Logistic regression (monthly retrain)
+2025-07-28,18960,188,98,80,Logistic regression (monthly retrain)
+2025-08-04,22952,206,118,70,Logistic regression (monthly retrain)
+2025-08-11,25524,234,130,97,Logistic regression (monthly retrain)
+2025-08-18,30097,234,154,108,Logistic regression (monthly retrain)
+2025-08-25,14204,170,73,43,Logistic regression (monthly retrain)
+2025-09-01,22476,222,116,70,Logistic regression (monthly retrain)
+2025-09-08,17082,181,88,49,Logistic regression (monthly retrain)
+2025-09-15,15549,182,82,48,Logistic regression (monthly retrain)
+2025-09-22,24828,275,128,84,Logistic regression (monthly retrain)
+2025-09-29,18037,156,94,45,Logistic regression (monthly retrain)
+2025-10-06,23525,194,119,85,Logistic regression (monthly retrain)
+2025-10-13,28268,177,146,80,Logistic regression (monthly retrain)
+2025-10-20,27841,174,142,88,Logistic regression (monthly retrain)
+2025-10-27,15015,131,78,44,Logistic regression (monthly retrain)
+2025-11-03,27017,216,139,76,Logistic regression (monthly retrain)
+2025-11-10,19284,122,100,35,Logistic regression (monthly retrain)
+2025-11-17,30084,231,153,75,Logistic regression (monthly retrain)
+2025-11-24,8719,68,46,12,Logistic regression (monthly retrain)
+2025-12-01,21903,126,111,24,Logistic regression (monthly retrain)
+2025-12-08,22604,122,118,21,Logistic regression (monthly retrain)
+2025-12-15,22365,127,115,22,Logistic regression (monthly retrain)
+2025-12-22,24177,147,124,26,Logistic regression (monthly retrain)
+2025-12-29,16265,105,86,10,Logistic regression (monthly retrain)
+2026-01-05,26875,128,136,10,Logistic regression (monthly retrain)
+2026-01-12,19701,122,102,2,Logistic regression (monthly retrain)
+2026-01-19,32495,136,166,18,Logistic regression (monthly retrain)
+2026-01-26,12555,92,67,4,Logistic regression (monthly retrain)
+2026-02-02,24203,123,123,7,Logistic regression (monthly retrain)
+2026-02-09,22781,126,117,10,Logistic regression (monthly retrain)
+2026-02-16,30822,149,158,18,Logistic regression (monthly retrain)
+2026-02-23,18485,92,95,3,Logistic regression (monthly retrain)
+2026-03-02,21879,98,112,11,Logistic regression (monthly retrain)
+2026-03-09,18818,105,97,5,Logistic regression (monthly retrain)
+2026-03-16,22323,114,115,12,Logistic regression (monthly retrain)
+2026-03-23,28241,132,145,21,Logistic regression (monthly retrain)
+2026-03-30,19671,99,102,8,Logistic regression (monthly retrain)
+2026-04-06,21642,90,111,8,Logistic regression (monthly retrain)
+2026-04-13,28404,134,146,25,Logistic regression (monthly retrain)
+2026-04-20,27935,128,142,16,Logistic regression (monthly retrain)
+2026-04-27,18364,92,95,6,Logistic regression (monthly retrain)
+2026-05-04,20816,121,108,12,Logistic regression (monthly retrain)
+2026-05-11,21045,105,108,4,Logistic regression (monthly retrain)
+2026-05-18,35009,161,179,33,Logistic regression (monthly retrain)
+2026-05-25,17632,98,92,2,Logistic regression (monthly retrain)
+2026-06-01,21383,91,110,5,Logistic regression (monthly retrain)
+2026-06-08,20778,125,107,10,Logistic regression (monthly retrain)
+2026-06-15,21950,132,112,27,Logistic regression (monthly retrain)
+2026-06-22,14585,117,76,22,Logistic regression (monthly retrain)
+2023-09-25,91,0,1,0,Online logistic regression
+2023-10-02,20135,104,103,17,Online logistic regression
+2023-10-09,21254,120,110,12,Online logistic regression
+2023-10-16,19959,121,103,9,Online logistic regression
+2023-10-23,26775,139,137,30,Online logistic regression
+2023-10-30,17613,119,93,17,Online logistic regression
+2023-11-06,13098,75,70,13,Online logistic regression
+2023-11-13,28013,119,143,30,Online logistic regression
+2023-11-20,26309,93,133,27,Online logistic regression
+2023-11-27,17644,113,94,25,Online logistic regression
+2023-12-04,17790,104,93,24,Online logistic regression
+2023-12-11,21047,123,109,28,Online logistic regression
+2023-12-18,31686,139,161,27,Online logistic regression
+2023-12-25,11782,61,61,15,Online logistic regression
+2024-01-01,12369,74,66,12,Online logistic regression
+2024-01-08,19432,93,100,16,Online logistic regression
+2024-01-15,19878,90,103,17,Online logistic regression
+2024-01-22,29315,135,151,47,Online logistic regression
+2024-01-29,19187,100,99,23,Online logistic regression
+2024-02-05,21976,109,114,22,Online logistic regression
+2024-02-12,23777,140,124,32,Online logistic regression
+2024-02-19,28706,116,148,37,Online logistic regression
+2024-02-26,20137,109,104,22,Online logistic regression
+2024-03-04,19955,106,103,28,Online logistic regression
+2024-03-11,18009,96,93,14,Online logistic regression
+2024-03-18,32210,151,164,36,Online logistic regression
+2024-03-25,12712,142,65,23,Online logistic regression
+2024-04-01,20234,116,105,34,Online logistic regression
+2024-04-08,19154,141,98,40,Online logistic regression
+2024-04-15,22623,181,116,34,Online logistic regression
+2024-04-22,30000,225,154,84,Online logistic regression
+2024-04-29,17769,195,92,38,Online logistic regression
+2024-05-06,17962,200,94,32,Online logistic regression
+2024-05-13,18390,204,96,31,Online logistic regression
+2024-05-20,28292,241,147,69,Online logistic regression
+2024-05-27,20083,175,105,25,Online logistic regression
+2024-06-03,22091,218,115,26,Online logistic regression
+2024-06-10,22312,266,116,35,Online logistic regression
+2024-06-17,30251,276,154,80,Online logistic regression
+2024-06-24,1207,33,10,6,Online logistic regression
+2024-07-01,32118,311,164,41,Online logistic regression
+2024-07-08,21661,206,112,30,Online logistic regression
+2024-07-15,17975,209,93,34,Online logistic regression
+2024-07-22,31120,282,159,85,Online logistic regression
+2024-07-29,19052,238,98,33,Online logistic regression
+2024-08-05,19984,223,104,27,Online logistic regression
+2024-08-12,25108,230,128,39,Online logistic regression
+2024-08-19,34882,302,178,81,Online logistic regression
+2024-08-26,15786,203,82,27,Online logistic regression
+2024-09-02,17876,185,94,35,Online logistic regression
+2024-09-09,18411,210,95,33,Online logistic regression
+2024-09-16,24415,237,126,38,Online logistic regression
+2024-09-23,26510,229,136,68,Online logistic regression
+2024-09-30,20232,210,104,34,Online logistic regression
+2024-10-07,24441,227,126,35,Online logistic regression
+2024-10-14,16824,152,87,20,Online logistic regression
+2024-10-21,29233,273,149,58,Online logistic regression
+2024-10-28,16160,207,84,31,Online logistic regression
+2024-11-04,19003,180,99,31,Online logistic regression
+2024-11-11,18062,173,95,31,Online logistic regression
+2024-11-18,36101,298,183,84,Online logistic regression
+2024-11-25,10186,118,53,18,Online logistic regression
+2024-12-02,23743,241,122,40,Online logistic regression
+2024-12-09,22817,248,119,45,Online logistic regression
+2024-12-16,36278,334,187,42,Online logistic regression
+2024-12-23,10704,211,58,22,Online logistic regression
+2024-12-30,11556,205,60,12,Online logistic regression
+2025-01-06,22049,179,113,58,Online logistic regression
+2025-01-13,24794,202,127,71,Online logistic regression
+2025-01-20,32015,193,164,87,Online logistic regression
+2025-01-27,20629,209,107,88,Online logistic regression
+2025-02-03,25354,213,129,79,Online logistic regression
+2025-02-10,21980,213,113,92,Online logistic regression
+2025-02-17,34853,249,178,102,Online logistic regression
+2025-02-24,17752,201,92,44,Online logistic regression
+2025-03-03,22090,199,113,55,Online logistic regression
+2025-03-10,16779,156,87,63,Online logistic regression
+2025-03-17,22564,186,116,75,Online logistic regression
+2025-03-24,30524,251,155,86,Online logistic regression
+2025-03-31,18869,184,97,48,Online logistic regression
+2025-04-07,23256,191,119,69,Online logistic regression
+2025-04-14,18610,217,96,72,Online logistic regression
+2025-04-21,28303,224,146,77,Online logistic regression
+2025-04-28,20068,145,104,51,Online logistic regression
+2025-05-05,20116,176,104,70,Online logistic regression
+2025-05-12,23810,187,124,86,Online logistic regression
+2025-05-19,32830,309,168,111,Online logistic regression
+2025-05-26,14142,106,73,30,Online logistic regression
+2025-06-02,19511,191,100,57,Online logistic regression
+2025-06-09,23595,166,121,63,Online logistic regression
+2025-06-16,14246,166,75,50,Online logistic regression
+2025-06-23,13978,146,74,37,Online logistic regression
+2025-06-30,24590,184,127,66,Online logistic regression
+2025-07-07,22298,171,114,71,Online logistic regression
+2025-07-14,21733,182,112,76,Online logistic regression
+2025-07-21,29908,206,152,87,Online logistic regression
+2025-07-28,18960,188,98,73,Online logistic regression
+2025-08-04,22952,206,118,60,Online logistic regression
+2025-08-11,25524,234,130,97,Online logistic regression
+2025-08-18,30097,234,154,98,Online logistic regression
+2025-08-25,14204,170,73,46,Online logistic regression
+2025-09-01,22476,222,116,74,Online logistic regression
+2025-09-08,17082,181,88,54,Online logistic regression
+2025-09-15,15549,182,82,56,Online logistic regression
+2025-09-22,24828,275,128,74,Online logistic regression
+2025-09-29,18037,156,94,46,Online logistic regression
+2025-10-06,23525,194,119,85,Online logistic regression
+2025-10-13,28268,177,146,76,Online logistic regression
+2025-10-20,27841,174,142,82,Online logistic regression
+2025-10-27,15015,131,78,40,Online logistic regression
+2025-11-03,27017,216,139,70,Online logistic regression
+2025-11-10,19284,122,100,29,Online logistic regression
+2025-11-17,30084,231,153,69,Online logistic regression
+2025-11-24,8719,68,46,11,Online logistic regression
+2025-12-01,21903,126,111,20,Online logistic regression
+2025-12-08,22604,122,118,19,Online logistic regression
+2025-12-15,22365,127,115,24,Online logistic regression
+2025-12-22,24177,147,124,30,Online logistic regression
+2025-12-29,16265,105,86,12,Online logistic regression
+2026-01-05,26875,128,136,9,Online logistic regression
+2026-01-12,19701,122,102,12,Online logistic regression
+2026-01-19,32495,136,166,39,Online logistic regression
+2026-01-26,12555,92,67,14,Online logistic regression
+2026-02-02,24203,123,123,24,Online logistic regression
+2026-02-09,22781,126,117,30,Online logistic regression
+2026-02-16,30822,149,158,45,Online logistic regression
+2026-02-23,18485,92,95,24,Online logistic regression
+2026-03-02,21879,98,112,32,Online logistic regression
+2026-03-09,18818,105,97,30,Online logistic regression
+2026-03-16,22323,114,115,34,Online logistic regression
+2026-03-23,28241,132,145,46,Online logistic regression
+2026-03-30,19671,99,102,36,Online logistic regression
+2026-04-06,21642,90,111,28,Online logistic regression
+2026-04-13,28404,134,146,59,Online logistic regression
+2026-04-20,27935,128,142,41,Online logistic regression
+2026-04-27,18364,92,95,29,Online logistic regression
+2026-05-04,20816,121,108,44,Online logistic regression
+2026-05-11,21045,105,108,36,Online logistic regression
+2026-05-18,35009,161,179,69,Online logistic regression
+2026-05-25,17632,98,92,23,Online logistic regression
+2026-06-01,21383,91,110,18,Online logistic regression
+2026-06-08,20778,125,107,45,Online logistic regression
+2026-06-15,21950,132,112,56,Online logistic regression
+2026-06-22,14585,117,76,23,Online logistic regression
+2023-09-25,91,0,1,0,Online LR + ADWIN
+2023-10-02,20135,104,103,17,Online LR + ADWIN
+2023-10-09,21254,120,110,12,Online LR + ADWIN
+2023-10-16,19959,121,103,9,Online LR + ADWIN
+2023-10-23,26775,139,137,30,Online LR + ADWIN
+2023-10-30,17613,119,93,17,Online LR + ADWIN
+2023-11-06,13098,75,70,13,Online LR + ADWIN
+2023-11-13,28013,119,143,30,Online LR + ADWIN
+2023-11-20,26309,93,133,27,Online LR + ADWIN
+2023-11-27,17644,113,94,25,Online LR + ADWIN
+2023-12-04,17790,104,93,24,Online LR + ADWIN
+2023-12-11,21047,123,109,28,Online LR + ADWIN
+2023-12-18,31686,139,161,27,Online LR + ADWIN
+2023-12-25,11782,61,61,15,Online LR + ADWIN
+2024-01-01,12369,74,66,12,Online LR + ADWIN
+2024-01-08,19432,93,100,16,Online LR + ADWIN
+2024-01-15,19878,90,103,17,Online LR + ADWIN
+2024-01-22,29315,135,151,47,Online LR + ADWIN
+2024-01-29,19187,100,99,23,Online LR + ADWIN
+2024-02-05,21976,109,114,22,Online LR + ADWIN
+2024-02-12,23777,140,124,32,Online LR + ADWIN
+2024-02-19,28706,116,148,37,Online LR + ADWIN
+2024-02-26,20137,109,104,22,Online LR + ADWIN
+2024-03-04,19955,106,103,28,Online LR + ADWIN
+2024-03-11,18009,96,93,14,Online LR + ADWIN
+2024-03-18,32210,151,164,36,Online LR + ADWIN
+2024-03-25,12712,142,65,23,Online LR + ADWIN
+2024-04-01,20234,116,105,34,Online LR + ADWIN
+2024-04-08,19154,141,98,40,Online LR + ADWIN
+2024-04-15,22623,181,116,34,Online LR + ADWIN
+2024-04-22,30000,225,154,84,Online LR + ADWIN
+2024-04-29,17769,195,92,38,Online LR + ADWIN
+2024-05-06,17962,200,94,32,Online LR + ADWIN
+2024-05-13,18390,204,96,31,Online LR + ADWIN
+2024-05-20,28292,241,147,69,Online LR + ADWIN
+2024-05-27,20083,175,105,25,Online LR + ADWIN
+2024-06-03,22091,218,115,26,Online LR + ADWIN
+2024-06-10,22312,266,116,35,Online LR + ADWIN
+2024-06-17,30251,276,154,80,Online LR + ADWIN
+2024-06-24,1207,33,10,6,Online LR + ADWIN
+2024-07-01,32118,311,164,41,Online LR + ADWIN
+2024-07-08,21661,206,112,30,Online LR + ADWIN
+2024-07-15,17975,209,93,34,Online LR + ADWIN
+2024-07-22,31120,282,159,85,Online LR + ADWIN
+2024-07-29,19052,238,98,33,Online LR + ADWIN
+2024-08-05,19984,223,104,27,Online LR + ADWIN
+2024-08-12,25108,230,128,39,Online LR + ADWIN
+2024-08-19,34882,302,178,81,Online LR + ADWIN
+2024-08-26,15786,203,82,27,Online LR + ADWIN
+2024-09-02,17876,185,94,35,Online LR + ADWIN
+2024-09-09,18411,210,95,33,Online LR + ADWIN
+2024-09-16,24415,237,126,38,Online LR + ADWIN
+2024-09-23,26510,229,136,68,Online LR + ADWIN
+2024-09-30,20232,210,104,34,Online LR + ADWIN
+2024-10-07,24441,227,126,35,Online LR + ADWIN
+2024-10-14,16824,152,87,20,Online LR + ADWIN
+2024-10-21,29233,273,149,58,Online LR + ADWIN
+2024-10-28,16160,207,84,31,Online LR + ADWIN
+2024-11-04,19003,180,99,31,Online LR + ADWIN
+2024-11-11,18062,173,95,31,Online LR + ADWIN
+2024-11-18,36101,298,183,84,Online LR + ADWIN
+2024-11-25,10186,118,53,18,Online LR + ADWIN
+2024-12-02,23743,241,122,40,Online LR + ADWIN
+2024-12-09,22817,248,119,45,Online LR + ADWIN
+2024-12-16,36278,334,187,42,Online LR + ADWIN
+2024-12-23,10704,211,58,22,Online LR + ADWIN
+2024-12-30,11556,205,60,12,Online LR + ADWIN
+2025-01-06,22049,179,113,58,Online LR + ADWIN
+2025-01-13,24794,202,127,71,Online LR + ADWIN
+2025-01-20,32015,193,164,84,Online LR + ADWIN
+2025-01-27,20629,209,107,86,Online LR + ADWIN
+2025-02-03,25354,213,129,83,Online LR + ADWIN
+2025-02-10,21980,213,113,92,Online LR + ADWIN
+2025-02-17,34853,249,178,99,Online LR + ADWIN
+2025-02-24,17752,201,92,45,Online LR + ADWIN
+2025-03-03,22090,199,113,58,Online LR + ADWIN
+2025-03-10,16779,156,87,65,Online LR + ADWIN
+2025-03-17,22564,186,116,76,Online LR + ADWIN
+2025-03-24,30524,251,155,86,Online LR + ADWIN
+2025-03-31,18869,184,97,54,Online LR + ADWIN
+2025-04-07,23256,191,119,69,Online LR + ADWIN
+2025-04-14,18610,217,96,75,Online LR + ADWIN
+2025-04-21,28303,224,146,74,Online LR + ADWIN
+2025-04-28,20068,145,104,53,Online LR + ADWIN
+2025-05-05,20116,176,104,72,Online LR + ADWIN
+2025-05-12,23810,187,124,86,Online LR + ADWIN
+2025-05-19,32830,309,168,113,Online LR + ADWIN
+2025-05-26,14142,106,73,31,Online LR + ADWIN
+2025-06-02,19511,191,100,63,Online LR + ADWIN
+2025-06-09,23595,166,121,66,Online LR + ADWIN
+2025-06-16,14246,166,75,51,Online LR + ADWIN
+2025-06-23,13978,146,74,38,Online LR + ADWIN
+2025-06-30,24590,184,127,69,Online LR + ADWIN
+2025-07-07,22298,171,114,70,Online LR + ADWIN
+2025-07-14,21733,182,112,76,Online LR + ADWIN
+2025-07-21,29908,206,152,88,Online LR + ADWIN
+2025-07-28,18960,188,98,77,Online LR + ADWIN
+2025-08-04,22952,206,118,73,Online LR + ADWIN
+2025-08-11,25524,234,130,96,Online LR + ADWIN
+2025-08-18,30097,234,154,96,Online LR + ADWIN
+2025-08-25,14204,170,73,47,Online LR + ADWIN
+2025-09-01,22476,222,116,76,Online LR + ADWIN
+2025-09-08,17082,181,88,56,Online LR + ADWIN
+2025-09-15,15549,182,82,59,Online LR + ADWIN
+2025-09-22,24828,275,128,75,Online LR + ADWIN
+2025-09-29,18037,156,94,48,Online LR + ADWIN
+2025-10-06,23525,194,119,87,Online LR + ADWIN
+2025-10-13,28268,177,146,77,Online LR + ADWIN
+2025-10-20,27841,174,142,84,Online LR + ADWIN
+2025-10-27,15015,131,78,41,Online LR + ADWIN
+2025-11-03,27017,216,139,71,Online LR + ADWIN
+2025-11-10,19284,122,100,30,Online LR + ADWIN
+2025-11-17,30084,231,153,69,Online LR + ADWIN
+2025-11-24,8719,68,46,11,Online LR + ADWIN
+2025-12-01,21903,126,111,21,Online LR + ADWIN
+2025-12-08,22604,122,118,19,Online LR + ADWIN
+2025-12-15,22365,127,115,21,Online LR + ADWIN
+2025-12-22,24177,147,124,39,Online LR + ADWIN
+2025-12-29,16265,105,86,22,Online LR + ADWIN
+2026-01-05,26875,128,136,25,Online LR + ADWIN
+2026-01-12,19701,122,102,18,Online LR + ADWIN
+2026-01-19,32495,136,166,45,Online LR + ADWIN
+2026-01-26,12555,92,67,18,Online LR + ADWIN
+2026-02-02,24203,123,123,22,Online LR + ADWIN
+2026-02-09,22781,126,117,36,Online LR + ADWIN
+2026-02-16,30822,149,158,48,Online LR + ADWIN
+2026-02-23,18485,92,95,24,Online LR + ADWIN
+2026-03-02,21879,98,112,36,Online LR + ADWIN
+2026-03-09,18818,105,97,30,Online LR + ADWIN
+2026-03-16,22323,114,115,29,Online LR + ADWIN
+2026-03-23,28241,132,145,44,Online LR + ADWIN
+2026-03-30,19671,99,102,31,Online LR + ADWIN
+2026-04-06,21642,90,111,24,Online LR + ADWIN
+2026-04-13,28404,134,146,57,Online LR + ADWIN
+2026-04-20,27935,128,142,39,Online LR + ADWIN
+2026-04-27,18364,92,95,26,Online LR + ADWIN
+2026-05-04,20816,121,108,43,Online LR + ADWIN
+2026-05-11,21045,105,108,33,Online LR + ADWIN
+2026-05-18,35009,161,179,67,Online LR + ADWIN
+2026-05-25,17632,98,92,20,Online LR + ADWIN
+2026-06-01,21383,91,110,21,Online LR + ADWIN
+2026-06-08,20778,125,107,42,Online LR + ADWIN
+2026-06-15,21950,132,112,49,Online LR + ADWIN
+2026-06-22,14585,117,76,24,Online LR + ADWIN
+2023-09-25,91,0,1,0,Adaptive random forest (ADWIN)
+2023-10-02,20135,104,103,27,Adaptive random forest (ADWIN)
+2023-10-09,21254,120,110,28,Adaptive random forest (ADWIN)
+2023-10-16,19959,121,103,36,Adaptive random forest (ADWIN)
+2023-10-23,26775,139,137,34,Adaptive random forest (ADWIN)
+2023-10-30,17613,119,93,36,Adaptive random forest (ADWIN)
+2023-11-06,13098,75,70,16,Adaptive random forest (ADWIN)
+2023-11-13,28013,119,143,40,Adaptive random forest (ADWIN)
+2023-11-20,26309,93,133,35,Adaptive random forest (ADWIN)
+2023-11-27,17644,113,94,28,Adaptive random forest (ADWIN)
+2023-12-04,17790,104,93,29,Adaptive random forest (ADWIN)
+2023-12-11,21047,123,109,24,Adaptive random forest (ADWIN)
+2023-12-18,31686,139,161,36,Adaptive random forest (ADWIN)
+2023-12-25,11782,61,61,14,Adaptive random forest (ADWIN)
+2024-01-01,12369,74,66,13,Adaptive random forest (ADWIN)
+2024-01-08,19432,93,100,13,Adaptive random forest (ADWIN)
+2024-01-15,19878,90,103,18,Adaptive random forest (ADWIN)
+2024-01-22,29315,135,151,38,Adaptive random forest (ADWIN)
+2024-01-29,19187,100,99,24,Adaptive random forest (ADWIN)
+2024-02-05,21976,109,114,20,Adaptive random forest (ADWIN)
+2024-02-12,23777,140,124,37,Adaptive random forest (ADWIN)
+2024-02-19,28706,116,148,34,Adaptive random forest (ADWIN)
+2024-02-26,20137,109,104,32,Adaptive random forest (ADWIN)
+2024-03-04,19955,106,103,35,Adaptive random forest (ADWIN)
+2024-03-11,18009,96,93,20,Adaptive random forest (ADWIN)
+2024-03-18,32210,151,164,39,Adaptive random forest (ADWIN)
+2024-03-25,12712,142,65,27,Adaptive random forest (ADWIN)
+2024-04-01,20234,116,105,56,Adaptive random forest (ADWIN)
+2024-04-08,19154,141,98,55,Adaptive random forest (ADWIN)
+2024-04-15,22623,181,116,55,Adaptive random forest (ADWIN)
+2024-04-22,30000,225,154,74,Adaptive random forest (ADWIN)
+2024-04-29,17769,195,92,44,Adaptive random forest (ADWIN)
+2024-05-06,17962,200,94,41,Adaptive random forest (ADWIN)
+2024-05-13,18390,204,96,43,Adaptive random forest (ADWIN)
+2024-05-20,28292,241,147,68,Adaptive random forest (ADWIN)
+2024-05-27,20083,175,105,67,Adaptive random forest (ADWIN)
+2024-06-03,22091,218,115,53,Adaptive random forest (ADWIN)
+2024-06-10,22312,266,116,57,Adaptive random forest (ADWIN)
+2024-06-17,30251,276,154,72,Adaptive random forest (ADWIN)
+2024-06-24,1207,33,10,7,Adaptive random forest (ADWIN)
+2024-07-01,32118,311,164,99,Adaptive random forest (ADWIN)
+2024-07-08,21661,206,112,48,Adaptive random forest (ADWIN)
+2024-07-15,17975,209,93,38,Adaptive random forest (ADWIN)
+2024-07-22,31120,282,159,73,Adaptive random forest (ADWIN)
+2024-07-29,19052,238,98,58,Adaptive random forest (ADWIN)
+2024-08-05,19984,223,104,54,Adaptive random forest (ADWIN)
+2024-08-12,25108,230,128,74,Adaptive random forest (ADWIN)
+2024-08-19,34882,302,178,113,Adaptive random forest (ADWIN)
+2024-08-26,15786,203,82,34,Adaptive random forest (ADWIN)
+2024-09-02,17876,185,94,48,Adaptive random forest (ADWIN)
+2024-09-09,18411,210,95,39,Adaptive random forest (ADWIN)
+2024-09-16,24415,237,126,42,Adaptive random forest (ADWIN)
+2024-09-23,26510,229,136,71,Adaptive random forest (ADWIN)
+2024-09-30,20232,210,104,41,Adaptive random forest (ADWIN)
+2024-10-07,24441,227,126,45,Adaptive random forest (ADWIN)
+2024-10-14,16824,152,87,37,Adaptive random forest (ADWIN)
+2024-10-21,29233,273,149,64,Adaptive random forest (ADWIN)
+2024-10-28,16160,207,84,46,Adaptive random forest (ADWIN)
+2024-11-04,19003,180,99,49,Adaptive random forest (ADWIN)
+2024-11-11,18062,173,95,36,Adaptive random forest (ADWIN)
+2024-11-18,36101,298,183,76,Adaptive random forest (ADWIN)
+2024-11-25,10186,118,53,22,Adaptive random forest (ADWIN)
+2024-12-02,23743,241,122,55,Adaptive random forest (ADWIN)
+2024-12-09,22817,248,119,55,Adaptive random forest (ADWIN)
+2024-12-16,36278,334,187,98,Adaptive random forest (ADWIN)
+2024-12-23,10704,211,58,32,Adaptive random forest (ADWIN)
+2024-12-30,11556,205,60,13,Adaptive random forest (ADWIN)
+2025-01-06,22049,179,113,3,Adaptive random forest (ADWIN)
+2025-01-13,24794,202,127,0,Adaptive random forest (ADWIN)
+2025-01-20,32015,193,164,81,Adaptive random forest (ADWIN)
+2025-01-27,20629,209,107,76,Adaptive random forest (ADWIN)
+2025-02-03,25354,213,129,93,Adaptive random forest (ADWIN)
+2025-02-10,21980,213,113,91,Adaptive random forest (ADWIN)
+2025-02-17,34853,249,178,114,Adaptive random forest (ADWIN)
+2025-02-24,17752,201,92,79,Adaptive random forest (ADWIN)
+2025-03-03,22090,199,113,73,Adaptive random forest (ADWIN)
+2025-03-10,16779,156,87,63,Adaptive random forest (ADWIN)
+2025-03-17,22564,186,116,72,Adaptive random forest (ADWIN)
+2025-03-24,30524,251,155,105,Adaptive random forest (ADWIN)
+2025-03-31,18869,184,97,78,Adaptive random forest (ADWIN)
+2025-04-07,23256,191,119,77,Adaptive random forest (ADWIN)
+2025-04-14,18610,217,96,69,Adaptive random forest (ADWIN)
+2025-04-21,28303,224,146,94,Adaptive random forest (ADWIN)
+2025-04-28,20068,145,104,69,Adaptive random forest (ADWIN)
+2025-05-05,20116,176,104,78,Adaptive random forest (ADWIN)
+2025-05-12,23810,187,124,86,Adaptive random forest (ADWIN)
+2025-05-19,32830,309,168,128,Adaptive random forest (ADWIN)
+2025-05-26,14142,106,73,36,Adaptive random forest (ADWIN)
+2025-06-02,19511,191,100,78,Adaptive random forest (ADWIN)
+2025-06-09,23595,166,121,68,Adaptive random forest (ADWIN)
+2025-06-16,14246,166,75,54,Adaptive random forest (ADWIN)
+2025-06-23,13978,146,74,58,Adaptive random forest (ADWIN)
+2025-06-30,24590,184,127,71,Adaptive random forest (ADWIN)
+2025-07-07,22298,171,114,75,Adaptive random forest (ADWIN)
+2025-07-14,21733,182,112,84,Adaptive random forest (ADWIN)
+2025-07-21,29908,206,152,113,Adaptive random forest (ADWIN)
+2025-07-28,18960,188,98,81,Adaptive random forest (ADWIN)
+2025-08-04,22952,206,118,100,Adaptive random forest (ADWIN)
+2025-08-11,25524,234,130,99,Adaptive random forest (ADWIN)
+2025-08-18,30097,234,154,119,Adaptive random forest (ADWIN)
+2025-08-25,14204,170,73,62,Adaptive random forest (ADWIN)
+2025-09-01,22476,222,116,82,Adaptive random forest (ADWIN)
+2025-09-08,17082,181,88,68,Adaptive random forest (ADWIN)
+2025-09-15,15549,182,82,59,Adaptive random forest (ADWIN)
+2025-09-22,24828,275,128,82,Adaptive random forest (ADWIN)
+2025-09-29,18037,156,94,62,Adaptive random forest (ADWIN)
+2025-10-06,23525,194,119,81,Adaptive random forest (ADWIN)
+2025-10-13,28268,177,146,72,Adaptive random forest (ADWIN)
+2025-10-20,27841,174,142,93,Adaptive random forest (ADWIN)
+2025-10-27,15015,131,78,50,Adaptive random forest (ADWIN)
+2025-11-03,27017,216,139,76,Adaptive random forest (ADWIN)
+2025-11-10,19284,122,100,36,Adaptive random forest (ADWIN)
+2025-11-17,30084,231,153,89,Adaptive random forest (ADWIN)
+2025-11-24,8719,68,46,23,Adaptive random forest (ADWIN)
+2025-12-01,21903,126,111,43,Adaptive random forest (ADWIN)
+2025-12-08,22604,122,118,33,Adaptive random forest (ADWIN)
+2025-12-15,22365,127,115,39,Adaptive random forest (ADWIN)
+2025-12-22,24177,147,124,85,Adaptive random forest (ADWIN)
+2025-12-29,16265,105,86,35,Adaptive random forest (ADWIN)
+2026-01-05,26875,128,136,36,Adaptive random forest (ADWIN)
+2026-01-12,19701,122,102,34,Adaptive random forest (ADWIN)
+2026-01-19,32495,136,166,70,Adaptive random forest (ADWIN)
+2026-01-26,12555,92,67,34,Adaptive random forest (ADWIN)
+2026-02-02,24203,123,123,41,Adaptive random forest (ADWIN)
+2026-02-09,22781,126,117,57,Adaptive random forest (ADWIN)
+2026-02-16,30822,149,158,78,Adaptive random forest (ADWIN)
+2026-02-23,18485,92,95,35,Adaptive random forest (ADWIN)
+2026-03-02,21879,98,112,38,Adaptive random forest (ADWIN)
+2026-03-09,18818,105,97,39,Adaptive random forest (ADWIN)
+2026-03-16,22323,114,115,54,Adaptive random forest (ADWIN)
+2026-03-23,28241,132,145,68,Adaptive random forest (ADWIN)
+2026-03-30,19671,99,102,42,Adaptive random forest (ADWIN)
+2026-04-06,21642,90,111,35,Adaptive random forest (ADWIN)
+2026-04-13,28404,134,146,72,Adaptive random forest (ADWIN)
+2026-04-20,27935,128,142,61,Adaptive random forest (ADWIN)
+2026-04-27,18364,92,95,39,Adaptive random forest (ADWIN)
+2026-05-04,20816,121,108,47,Adaptive random forest (ADWIN)
+2026-05-11,21045,105,108,44,Adaptive random forest (ADWIN)
+2026-05-18,35009,161,179,93,Adaptive random forest (ADWIN)
+2026-05-25,17632,98,92,40,Adaptive random forest (ADWIN)
+2026-06-01,21383,91,110,26,Adaptive random forest (ADWIN)
+2026-06-08,20778,125,107,53,Adaptive random forest (ADWIN)
+2026-06-15,21950,132,112,67,Adaptive random forest (ADWIN)
+2026-06-22,14585,117,76,36,Adaptive random forest (ADWIN)
+2023-09-25,91,0,1,0,"Logistic regression (monthly retrain, 180-day window)"
+2023-10-02,20135,104,103,17,"Logistic regression (monthly retrain, 180-day window)"
+2023-10-09,21254,120,110,12,"Logistic regression (monthly retrain, 180-day window)"
+2023-10-16,19959,121,103,9,"Logistic regression (monthly retrain, 180-day window)"
+2023-10-23,26775,139,137,26,"Logistic regression (monthly retrain, 180-day window)"
+2023-10-30,17613,119,93,14,"Logistic regression (monthly retrain, 180-day window)"
+2023-11-06,13098,75,70,7,"Logistic regression (monthly retrain, 180-day window)"
+2023-11-13,28013,119,143,9,"Logistic regression (monthly retrain, 180-day window)"
+2023-11-20,26309,93,133,14,"Logistic regression (monthly retrain, 180-day window)"
+2023-11-27,17644,113,94,13,"Logistic regression (monthly retrain, 180-day window)"
+2023-12-04,17790,104,93,6,"Logistic regression (monthly retrain, 180-day window)"
+2023-12-11,21047,123,109,10,"Logistic regression (monthly retrain, 180-day window)"
+2023-12-18,31686,139,161,7,"Logistic regression (monthly retrain, 180-day window)"
+2023-12-25,11782,61,61,4,"Logistic regression (monthly retrain, 180-day window)"
+2024-01-01,12369,74,66,6,"Logistic regression (monthly retrain, 180-day window)"
+2024-01-08,19432,93,100,10,"Logistic regression (monthly retrain, 180-day window)"
+2024-01-15,19878,90,103,9,"Logistic regression (monthly retrain, 180-day window)"
+2024-01-22,29315,135,151,45,"Logistic regression (monthly retrain, 180-day window)"
+2024-01-29,19187,100,99,14,"Logistic regression (monthly retrain, 180-day window)"
+2024-02-05,21976,109,114,19,"Logistic regression (monthly retrain, 180-day window)"
+2024-02-12,23777,140,124,27,"Logistic regression (monthly retrain, 180-day window)"
+2024-02-19,28706,116,148,35,"Logistic regression (monthly retrain, 180-day window)"
+2024-02-26,20137,109,104,12,"Logistic regression (monthly retrain, 180-day window)"
+2024-03-04,19955,106,103,20,"Logistic regression (monthly retrain, 180-day window)"
+2024-03-11,18009,96,93,14,"Logistic regression (monthly retrain, 180-day window)"
+2024-03-18,32210,151,164,48,"Logistic regression (monthly retrain, 180-day window)"
+2024-03-25,12712,142,65,19,"Logistic regression (monthly retrain, 180-day window)"
+2024-04-01,20234,116,105,25,"Logistic regression (monthly retrain, 180-day window)"
+2024-04-08,19154,141,98,40,"Logistic regression (monthly retrain, 180-day window)"
+2024-04-15,22623,181,116,35,"Logistic regression (monthly retrain, 180-day window)"
+2024-04-22,30000,225,154,76,"Logistic regression (monthly retrain, 180-day window)"
+2024-04-29,17769,195,92,36,"Logistic regression (monthly retrain, 180-day window)"
+2024-05-06,17962,200,94,27,"Logistic regression (monthly retrain, 180-day window)"
+2024-05-13,18390,204,96,28,"Logistic regression (monthly retrain, 180-day window)"
+2024-05-20,28292,241,147,55,"Logistic regression (monthly retrain, 180-day window)"
+2024-05-27,20083,175,105,34,"Logistic regression (monthly retrain, 180-day window)"
+2024-06-03,22091,218,115,32,"Logistic regression (monthly retrain, 180-day window)"
+2024-06-10,22312,266,116,37,"Logistic regression (monthly retrain, 180-day window)"
+2024-06-17,30251,276,154,79,"Logistic regression (monthly retrain, 180-day window)"
+2024-06-24,1207,33,10,7,"Logistic regression (monthly retrain, 180-day window)"
+2024-07-01,32118,311,164,44,"Logistic regression (monthly retrain, 180-day window)"
+2024-07-08,21661,206,112,31,"Logistic regression (monthly retrain, 180-day window)"
+2024-07-15,17975,209,93,39,"Logistic regression (monthly retrain, 180-day window)"
+2024-07-22,31120,282,159,82,"Logistic regression (monthly retrain, 180-day window)"
+2024-07-29,19052,238,98,34,"Logistic regression (monthly retrain, 180-day window)"
+2024-08-05,19984,223,104,20,"Logistic regression (monthly retrain, 180-day window)"
+2024-08-12,25108,230,128,36,"Logistic regression (monthly retrain, 180-day window)"
+2024-08-19,34882,302,178,80,"Logistic regression (monthly retrain, 180-day window)"
+2024-08-26,15786,203,82,17,"Logistic regression (monthly retrain, 180-day window)"
+2024-09-02,17876,185,94,25,"Logistic regression (monthly retrain, 180-day window)"
+2024-09-09,18411,210,95,25,"Logistic regression (monthly retrain, 180-day window)"
+2024-09-16,24415,237,126,40,"Logistic regression (monthly retrain, 180-day window)"
+2024-09-23,26510,229,136,56,"Logistic regression (monthly retrain, 180-day window)"
+2024-09-30,20232,210,104,31,"Logistic regression (monthly retrain, 180-day window)"
+2024-10-07,24441,227,126,18,"Logistic regression (monthly retrain, 180-day window)"
+2024-10-14,16824,152,87,19,"Logistic regression (monthly retrain, 180-day window)"
+2024-10-21,29233,273,149,63,"Logistic regression (monthly retrain, 180-day window)"
+2024-10-28,16160,207,84,24,"Logistic regression (monthly retrain, 180-day window)"
+2024-11-04,19003,180,99,22,"Logistic regression (monthly retrain, 180-day window)"
+2024-11-11,18062,173,95,23,"Logistic regression (monthly retrain, 180-day window)"
+2024-11-18,36101,298,183,75,"Logistic regression (monthly retrain, 180-day window)"
+2024-11-25,10186,118,53,10,"Logistic regression (monthly retrain, 180-day window)"
+2024-12-02,23743,241,122,34,"Logistic regression (monthly retrain, 180-day window)"
+2024-12-09,22817,248,119,34,"Logistic regression (monthly retrain, 180-day window)"
+2024-12-16,36278,334,187,29,"Logistic regression (monthly retrain, 180-day window)"
+2024-12-23,10704,211,58,21,"Logistic regression (monthly retrain, 180-day window)"
+2024-12-30,11556,205,60,8,"Logistic regression (monthly retrain, 180-day window)"
+2025-01-06,22049,179,113,57,"Logistic regression (monthly retrain, 180-day window)"
+2025-01-13,24794,202,127,76,"Logistic regression (monthly retrain, 180-day window)"
+2025-01-20,32015,193,164,69,"Logistic regression (monthly retrain, 180-day window)"
+2025-01-27,20629,209,107,75,"Logistic regression (monthly retrain, 180-day window)"
+2025-02-03,25354,213,129,71,"Logistic regression (monthly retrain, 180-day window)"
+2025-02-10,21980,213,113,91,"Logistic regression (monthly retrain, 180-day window)"
+2025-02-17,34853,249,178,89,"Logistic regression (monthly retrain, 180-day window)"
+2025-02-24,17752,201,92,39,"Logistic regression (monthly retrain, 180-day window)"
+2025-03-03,22090,199,113,57,"Logistic regression (monthly retrain, 180-day window)"
+2025-03-10,16779,156,87,61,"Logistic regression (monthly retrain, 180-day window)"
+2025-03-17,22564,186,116,82,"Logistic regression (monthly retrain, 180-day window)"
+2025-03-24,30524,251,155,97,"Logistic regression (monthly retrain, 180-day window)"
+2025-03-31,18869,184,97,50,"Logistic regression (monthly retrain, 180-day window)"
+2025-04-07,23256,191,119,77,"Logistic regression (monthly retrain, 180-day window)"
+2025-04-14,18610,217,96,75,"Logistic regression (monthly retrain, 180-day window)"
+2025-04-21,28303,224,146,91,"Logistic regression (monthly retrain, 180-day window)"
+2025-04-28,20068,145,104,64,"Logistic regression (monthly retrain, 180-day window)"
+2025-05-05,20116,176,104,70,"Logistic regression (monthly retrain, 180-day window)"
+2025-05-12,23810,187,124,90,"Logistic regression (monthly retrain, 180-day window)"
+2025-05-19,32830,309,168,125,"Logistic regression (monthly retrain, 180-day window)"
+2025-05-26,14142,106,73,35,"Logistic regression (monthly retrain, 180-day window)"
+2025-06-02,19511,191,100,65,"Logistic regression (monthly retrain, 180-day window)"
+2025-06-09,23595,166,121,68,"Logistic regression (monthly retrain, 180-day window)"
+2025-06-16,14246,166,75,53,"Logistic regression (monthly retrain, 180-day window)"
+2025-06-23,13978,146,74,58,"Logistic regression (monthly retrain, 180-day window)"
+2025-06-30,24590,184,127,76,"Logistic regression (monthly retrain, 180-day window)"
+2025-07-07,22298,171,114,74,"Logistic regression (monthly retrain, 180-day window)"
+2025-07-14,21733,182,112,84,"Logistic regression (monthly retrain, 180-day window)"
+2025-07-21,29908,206,152,110,"Logistic regression (monthly retrain, 180-day window)"
+2025-07-28,18960,188,98,81,"Logistic regression (monthly retrain, 180-day window)"
+2025-08-04,22952,206,118,82,"Logistic regression (monthly retrain, 180-day window)"
+2025-08-11,25524,234,130,104,"Logistic regression (monthly retrain, 180-day window)"
+2025-08-18,30097,234,154,116,"Logistic regression (monthly retrain, 180-day window)"
+2025-08-25,14204,170,73,54,"Logistic regression (monthly retrain, 180-day window)"
+2025-09-01,22476,222,116,75,"Logistic regression (monthly retrain, 180-day window)"
+2025-09-08,17082,181,88,52,"Logistic regression (monthly retrain, 180-day window)"
+2025-09-15,15549,182,82,62,"Logistic regression (monthly retrain, 180-day window)"
+2025-09-22,24828,275,128,92,"Logistic regression (monthly retrain, 180-day window)"
+2025-09-29,18037,156,94,51,"Logistic regression (monthly retrain, 180-day window)"
+2025-10-06,23525,194,119,88,"Logistic regression (monthly retrain, 180-day window)"
+2025-10-13,28268,177,146,80,"Logistic regression (monthly retrain, 180-day window)"
+2025-10-20,27841,174,142,88,"Logistic regression (monthly retrain, 180-day window)"
+2025-10-27,15015,131,78,48,"Logistic regression (monthly retrain, 180-day window)"
+2025-11-03,27017,216,139,80,"Logistic regression (monthly retrain, 180-day window)"
+2025-11-10,19284,122,100,32,"Logistic regression (monthly retrain, 180-day window)"
+2025-11-17,30084,231,153,82,"Logistic regression (monthly retrain, 180-day window)"
+2025-11-24,8719,68,46,10,"Logistic regression (monthly retrain, 180-day window)"
+2025-12-01,21903,126,111,23,"Logistic regression (monthly retrain, 180-day window)"
+2025-12-08,22604,122,118,19,"Logistic regression (monthly retrain, 180-day window)"
+2025-12-15,22365,127,115,27,"Logistic regression (monthly retrain, 180-day window)"
+2025-12-22,24177,147,124,44,"Logistic regression (monthly retrain, 180-day window)"
+2025-12-29,16265,105,86,10,"Logistic regression (monthly retrain, 180-day window)"
+2026-01-05,26875,128,136,9,"Logistic regression (monthly retrain, 180-day window)"
+2026-01-12,19701,122,102,3,"Logistic regression (monthly retrain, 180-day window)"
+2026-01-19,32495,136,166,24,"Logistic regression (monthly retrain, 180-day window)"
+2026-01-26,12555,92,67,4,"Logistic regression (monthly retrain, 180-day window)"
+2026-02-02,24203,123,123,14,"Logistic regression (monthly retrain, 180-day window)"
+2026-02-09,22781,126,117,13,"Logistic regression (monthly retrain, 180-day window)"
+2026-02-16,30822,149,158,25,"Logistic regression (monthly retrain, 180-day window)"
+2026-02-23,18485,92,95,10,"Logistic regression (monthly retrain, 180-day window)"
+2026-03-02,21879,98,112,18,"Logistic regression (monthly retrain, 180-day window)"
+2026-03-09,18818,105,97,18,"Logistic regression (monthly retrain, 180-day window)"
+2026-03-16,22323,114,115,25,"Logistic regression (monthly retrain, 180-day window)"
+2026-03-23,28241,132,145,35,"Logistic regression (monthly retrain, 180-day window)"
+2026-03-30,19671,99,102,25,"Logistic regression (monthly retrain, 180-day window)"
+2026-04-06,21642,90,111,22,"Logistic regression (monthly retrain, 180-day window)"
+2026-04-13,28404,134,146,53,"Logistic regression (monthly retrain, 180-day window)"
+2026-04-20,27935,128,142,37,"Logistic regression (monthly retrain, 180-day window)"
+2026-04-27,18364,92,95,28,"Logistic regression (monthly retrain, 180-day window)"
+2026-05-04,20816,121,108,41,"Logistic regression (monthly retrain, 180-day window)"
+2026-05-11,21045,105,108,30,"Logistic regression (monthly retrain, 180-day window)"
+2026-05-18,35009,161,179,62,"Logistic regression (monthly retrain, 180-day window)"
+2026-05-25,17632,98,92,21,"Logistic regression (monthly retrain, 180-day window)"
+2026-06-01,21383,91,110,22,"Logistic regression (monthly retrain, 180-day window)"
+2026-06-08,20778,125,107,47,"Logistic regression (monthly retrain, 180-day window)"
+2026-06-15,21950,132,112,59,"Logistic regression (monthly retrain, 180-day window)"
+2026-06-22,14585,117,76,27,"Logistic regression (monthly retrain, 180-day window)"

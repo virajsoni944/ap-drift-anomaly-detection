@@ -1,0 +1,10 @@
+seed 1 rows 3434406 anomalies 25274 rate 0.0074
+atype   exact_dup  fictitious  fictitious_round  ...  near_dup  split  wrong_payee
+regime                                           ...                              
+R1           2020         871                 0  ...         0      0            0
+R2           4289        1686                 0  ...         0      0            0
+R3              0           0                 0  ...      1166   5127         1332
+R4            921           0               871  ...       186    938          220
+
+[4 rows x 8 columns]
+max RSS GB 3.63

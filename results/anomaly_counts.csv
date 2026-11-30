@@ -1,0 +1,6 @@
+regime,exact_dup,fictitious,fictitious_round,inflated,low_slow,near_dup,split,wrong_payee,Total
+R1,2085,848,0,1231,0,0,0,0,4164
+R2,4286,1705,0,2567,0,0,0,0,8558
+R3,0,0,0,0,0,1174,5160,1288,7622
+R4,913,0,866,0,1783,202,933,231,4928
+Total,7284,2553,866,3798,1783,1376,6093,1519,25272
