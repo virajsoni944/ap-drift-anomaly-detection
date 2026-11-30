@@ -2,7 +2,7 @@
 
 Code for the paper *Drift-Aware Anomaly Detection for Public-Sector Accounts Payable: A Prequential Evaluation on Three Years of Indiana State Vendor Payments* (Viraj Soni).
 
-The pipeline turns three fiscal years of real Indiana state vendor payments into a labelled payment stream with documented anomaly drift, then replays the stream day by day to compare seven detectors under a daily review budget and delayed labels. Every number, table and figure in the paper is produced by these scripts.
+The pipeline turns three fiscal years of real Indiana state vendor payments into a labelled payment stream with documented anomaly drift, then replays the stream day by day to compare eight detectors under a daily review budget and delayed labels, with full or partial feedback. Every number, table and figure in the paper is produced by these scripts.
 
 ## Data
 
